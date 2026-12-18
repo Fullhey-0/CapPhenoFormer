@@ -6,7 +6,7 @@ This is the official repository for our paper, "CapPhenoFormer: Joint RGB-D inst
 <img width="1212" height="714" alt="image" src="https://github.com/user-attachments/assets/4548ef96-e50e-41ba-a886-a872cbb88454" />
 # Result
 <img width="810" height="249" alt="image" src="https://github.com/user-attachments/assets/c25a0856-b733-4c39-8789-0eaddabf9f3c" />
-<img width="803" height="219" alt="image" src="https://github.com/user-attachments/assets/b9a3eb54-1574-413a-b14b-42b4453058d7" />
+<img width="810" height="249" alt="image" src="https://github.com/user-attachments/assets/b9a3eb54-1574-413a-b14b-42b4453058d7" />
 
 
 
