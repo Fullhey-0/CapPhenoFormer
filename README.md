@@ -10,7 +10,12 @@ This is the official repository for our paper, "CapPhenoFormer: Joint RGB-D inst
 <img width="810" height="249" alt="image" src="https://github.com/user-attachments/assets/c25a0856-b733-4c39-8789-0eaddabf9f3c" />
 <img width="810" height="249" alt="image" src="https://github.com/user-attachments/assets/b9a3eb54-1574-413a-b14b-42b4453058d7" />
 
+# Dataset
+The dataset used in this work, including the raw RGB-depth data and the manually annotated segmentation masks and 
+keypoints, will be made publicly available once the manuscript is accepted.
 
+# Contact
+Please drop me an email for any problems or discussion: 1669118075@qq.com
 
 
 
